@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Harsh Vishwakarma<br><br>🎓 Science student with interest in technology  <br>💻 Currently learning Python, HTML, CSS and GitHub  <br>📚 Exploring programming, problem solving and projects  <br>🌱 Beginner developer, aiming to improve skills step by step
+👋 Hi, I'm Harsh Vishwakarma<br><br>🎓 Science student with interest in technology and explore in every field <br>💻 I have learnt Python, MYSQL, HTML, CSS, JAVASCRIPT, BOOTSTRAP, PHP and GitHub  <br>📚 Exploring programming, problem solving and projects  <br>🌱 Beginner Frontend developer, aiming to improve skills step by step
 
 
 ## 🌐 Socials:
